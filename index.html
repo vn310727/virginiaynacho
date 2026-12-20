@@ -1,6 +1,1039 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Virginia & Nacho | Nuestra boda</title><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><style>:root{--ink:#344b52;--paper:#f8f5ee;--sand:#eae4d8}body{background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif}h1,h2,.brand{font-family:Georgia,serif}h1{font-size:clamp(3rem,9vw,6rem)}.hero{background:var(--sand);padding:100px 16px}.section{padding:65px 16px}.eyebrow{letter-spacing:.22em;font-size:.8rem}.btn-primary{background:var(--ink);border-color:var(--ink)}.ticket{border:1px solid #b9b4a9;border-radius:12px;padding:32px;background:#fffdf8}.stop{padding:12px;border-bottom:1px dashed #b9b4a9}.count{font-size:clamp(1.5rem,5vw,2.5rem);font-family:Georgia,serif}.nav-link{color:var(--ink)}footer{background:var(--ink);color:white}html{scroll-behavior:smooth}
-*{box-sizing:border-box}body{margin:0;line-height:1.6}a,button{touch-action:manipulation}section[id],header[id]{scroll-margin-top:85px}.site-nav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid #d8d1c4}.nav-inner{max-width:1140px;margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}.nav-menu{display:flex;gap:8px;align-items:center}.nav-menu a{display:block;padding:10px 12px;border-radius:6px}.nav-menu a:hover{background:var(--sand)}.menu-toggle{display:none;background:transparent;border:1px solid var(--ink);border-radius:6px;color:var(--ink);min-height:44px;padding:8px 14px}.hero{padding:clamp(48px,10vw,110px) 20px}.hero h1{font-size:clamp(2.5rem,7.5vw,6rem);line-height:1.12;overflow-wrap:break-word}.section{padding:clamp(36px,6vw,72px) 16px}.ticket{padding:clamp(16px,3vw,32px);overflow-wrap:break-word}.stop{display:flex;align-items:center;min-height:48px}.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;white-space:normal}.count{font-variant-numeric:tabular-nums}#countdown>div{min-width:0}#countdown .small{font-size:clamp(.65rem,2.7vw,.875rem)}.brand{white-space:nowrap}a:focus-visible,button:focus-visible{outline:3px solid #8a6743;outline-offset:3px}
-@media(max-width:767px){.nav-inner{flex-wrap:wrap;padding:10px 16px}.menu-toggle{display:block}.nav-menu{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0}.nav-menu.open{display:flex}.nav-menu a{padding:12px 8px;min-height:44px}.hero .btn,#rsvp .btn{width:100%;max-width:340px}.hero .eyebrow{letter-spacing:.14em}.hero .fs-4{font-size:1.25rem!important}.ticket p:last-child{margin-bottom:0}.section h2{font-size:clamp(1.5rem,5vw,2rem)}footer{padding-inline:16px}.count{font-size:clamp(1.35rem,6vw,2rem)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.map-card iframe{display:block;width:100%;height:clamp(260px,45vw,420px);border:0;border-radius:8px}.btn-primary:disabled{background:var(--ink);border-color:var(--ink);opacity:.6}@media(max-width:767px){.map-card .btn{width:100%}}
-.dev-notes{max-width:850px;margin:auto}.dev-notes .ticket{height:100%;text-align:left}.dev-label{font-family:monospace;font-size:.8rem;letter-spacing:.08em;color:var(--ink)}.dev-notes h3{font-size:1.15rem;margin:10px 0}.dev-notes p{margin-bottom:0}.dev-signoff{font-size:.875rem;margin-top:24px}</style></head><body><nav class="site-nav" aria-label="Navegación principal"><div class="nav-inner"><a class="brand fs-4 text-decoration-none text-reset" href="#inicio">V &amp; N</a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav-menu">☰ Menú</button><div class="nav-menu" id="nav-menu"><a class="nav-link" href="#boda">Itinerario</a><a class="nav-link" href="#viaje">El viaje</a><a class="nav-link" href="#rsvp">¿Nos acompañas?</a><a class="nav-link" href="#notas">Notas de los desarrolladores</a></div></div></nav><header id="inicio" class="hero text-center"><div class="fs-1">✈</div><p class="eyebrow">NUESTRO PRÓXIMO DESTINO</p><h1>Virginia &amp; Nacho</h1><p class="fs-4">¡Nos casamos!</p><p class="eyebrow">31 · 07 · 2027 — LEÓN</p><a class="btn btn-primary px-4 py-2 mt-3" href="#rsvp">Confirmar asistencia</a></header><main><section class="section container text-center"><h2>De mejores amigos a compañeros de viaje</h2><p class="mt-3">Nos encantaría que nos acompañaras en esta nueva aventura.</p><div class="row g-2 mx-auto mt-4" style="max-width:560px" id="countdown"></div></section><section id="boda" class="section" style="background:var(--sand)"><div class="container" style="max-width:750px"><h2 class="text-center mb-4">El itinerario</h2><div class="ticket"><p class="eyebrow">TARJETA DE EMBARQUE · V & N</p><div class="stop">📍 &nbsp; León · Punto de encuentro</div><div class="stop">🚌 &nbsp; Salida en autobús</div><div class="stop">💍 &nbsp; Ceremonia · El Cigarral de Cembranos</div><div class="stop">🍽 &nbsp; Banquete</div><div class="stop">♫ &nbsp; Baile y celebración</div><div class="stop">🚌 &nbsp; Regreso a León</div><p class="small mt-3 mb-0">Horarios y punto de recogida próximamente.</p></div></div></section><section id="viaje" class="section container text-center"><h2>Información para el viaje</h2><div class="row g-3 mt-3"><div class="col-md-4"><div class="ticket h-100"><h3 class="h5">Ubicación</h3><p class="mb-1"><strong>El Cigarral de Cembranos</strong></p><p>Carretera de San Cibrián, s/n<br>24231 Cembranos (León)</p><a class="btn btn-outline-secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=El%20Cigarral%20de%20Cembranos%2C%20Carretera%20de%20San%20Cibrian%2C%20Cembranos%2C%20Leon%2C%20Espa%C3%B1a" target="_blank" rel="noopener noreferrer">Cómo llegar</a></div></div><div class="col-md-4"><div class="ticket h-100"><h3 class="h5">Autobuses</h3><p>Habrá información sobre las salidas y el regreso a León.</p></div></div><div class="col-md-4"><div class="ticket h-100"><h3 class="h5">Horarios</h3><p>Consulta aquí los detalles cuando estén confirmados.</p></div></div></div><div class="ticket mt-4 map-card"><h3 class="h5 mb-3">Dónde celebramos la boda</h3><iframe title="Google Maps: El Cigarral de Cembranos" src="https://maps.google.com/maps?q=El%20Cigarral%20de%20Cembranos%2C%20Carretera%20de%20San%20Cibrian%2C%20Cembranos%2C%20Leon%2C%20Espa%C3%B1a&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a class="btn btn-primary mt-3" href="https://www.google.com/maps/search/?api=1&amp;query=El%20Cigarral%20de%20Cembranos%2C%20Carretera%20de%20San%20Cibrian%2C%20Cembranos%2C%20Leon%2C%20Espa%C3%B1a" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a></div></section><section id="rsvp" class="section text-center" style="background:var(--sand)"><div class="container" style="max-width:600px"><h2>¿Nos acompañas?</h2><p>Pronto podrás confirmar tu asistencia y tus necesidades de transporte y alimentación.</p><!-- Sustituir este aviso por un enlace a un formulario privado de Google Forms o Microsoft Forms. --><button class="btn btn-primary" disabled>Confirmar asistencia</button><p class="small mt-2 mb-0">Todavía no disponible</p></div></section><section id="notas" class="section container text-center"><div class="dev-notes"><p class="eyebrow mb-2">ENTRE INGENIEROS</p><h2>Notas de los desarrolladores</h2><p>Porque organizar una boda también tiene sus incidencias.</p><div class="row g-3 mt-3"><div class="col-md-6"><article class="ticket"><span class="dev-label">&lt;/&gt; · MODO COLABORATIVO</span><h3>¿Sugerencias para mejorar la web?</h3><p>A todo el que quiera hacer recomendaciones sobre la web, le paso el repositorio. ¡Se aceptan pull requests, no solo opiniones!</p></article></div><div class="col-md-6"><article class="ticket"><span class="dev-label">🐞 · SOPORTE TÉCNICO</span><h3>Departamento de incidencias: Cris</h3><p>Y para Cris, que es muy fan de reportar incidencias por privado: hemos habilitado un canal exclusivo. Eso sí, el plazo de resolución es hasta después de la luna de miel.</p></article></div></div><p class="dev-signoff">Versión 1.0 · Boda en producción el 31/07/2027 · Esperemos que sin bugs.</p></div></section></main><footer class="text-center py-4">Virginia &amp; Nacho · 31.07.2027</footer><script>function update(){const seconds=Math.max(0,Math.floor((new Date('2027-07-31T00:00:00+02:00')-Date.now())/1000));const vals=[Math.floor(seconds/86400),Math.floor(seconds/3600)%24,Math.floor(seconds/60)%60,seconds%60];document.getElementById('countdown').innerHTML=vals.map((v,i)=>`<div class="col-3"><div class="count">${v}</div><div class="small">${['Días','Horas','Minutos','Segundos'][i]}</div></div>`).join('')}update();setInterval(update,1000);const toggle=document.querySelector('.menu-toggle'), menu=document.getElementById('nav-menu');function closeMenu(){menu.classList.remove('open');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){closeMenu();toggle.focus()}});window.matchMedia('(min-width:768px)').addEventListener('change',closeMenu);</script></body></html>
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Virginia & Nacho | Nuestra boda</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <style>
+            :root {
+                --ink:#344b52;
+                --paper:#f8f5ee;
+                --sand:#eae4d8
+            }
+            body {
+                background:var(--paper);
+                color:var(--ink);
+                font-family:system-ui,sans-serif
+            }
+            h1,h2,.brand {
+                font-family:Georgia,serif
+            }
+            h1 {
+                font-size:clamp(3rem,9vw,6rem)
+            }
+            .hero {
+                background:var(--sand);
+                padding:100px 16px
+            }
+            .section {
+                padding:65px 16px
+            }
+            .eyebrow {
+                letter-spacing:.22em;
+                font-size:.8rem
+            }
+            .btn-primary {
+                background:var(--ink);
+                border-color:var(--ink)
+            }
+            .ticket {
+                border:1px solid #b9b4a9;
+                border-radius:12px;
+                padding:32px;
+                background:#fffdf8
+            }
+            .stop {
+                padding:12px;
+                border-bottom:1px dashed #b9b4a9
+            }
+            .count {
+                font-size:clamp(1.5rem,5vw,2.5rem);
+                font-family:Georgia,serif
+            }
+            .nav-link {
+                color:var(--ink)
+            }
+            footer {
+                background:var(--ink);
+                color:white
+            }
+            html {
+                scroll-behavior:smooth
+            }
+            * {
+                box-sizing:border-box
+            }
+            body {
+                margin:0;
+                line-height:1.6
+            }
+            a,button {
+                touch-action:manipulation
+            }
+            section[id],header[id] {
+                scroll-margin-top:85px
+            }
+            .site-nav {
+                position:sticky;
+                top:0;
+                z-index:10;
+                background:var(--paper);
+                border-bottom:1px solid #d8d1c4
+            }
+            .nav-inner {
+                max-width:1140px;
+                margin:auto;
+                padding:12px 24px;
+                display:flex;
+                align-items:center;
+                justify-content:space-between;
+                gap:12px
+            }
+            .nav-menu {
+                display:flex;
+                gap:8px;
+                align-items:center
+            }
+            .nav-menu a {
+                display:block;
+                padding:10px 12px;
+                border-radius:6px
+            }
+            .nav-menu a:hover {
+                background:var(--sand)
+            }
+            .menu-toggle {
+                display:none;
+                background:transparent;
+                border:1px solid var(--ink);
+                border-radius:6px;
+                color:var(--ink);
+                min-height:44px;
+                padding:8px 14px
+            }
+            .hero {
+                padding:clamp(48px,10vw,110px) 20px
+            }
+            .hero h1 {
+                font-size:clamp(2.5rem,7.5vw,6rem);
+                line-height:1.12;
+                overflow-wrap:break-word
+            }
+            .section {
+                padding:clamp(36px,6vw,72px) 16px
+            }
+            .ticket {
+                padding:clamp(16px,3vw,32px);
+                overflow-wrap:break-word
+            }
+            .stop {
+                display:flex;
+                align-items:center;
+                min-height:48px
+            }
+            .btn {
+                min-height:44px;
+                display:inline-flex;
+                align-items:center;
+                justify-content:center;
+                white-space:normal
+            }
+            .count {
+                font-variant-numeric:tabular-nums
+            }
+            #countdown>div {
+                min-width:0
+            }
+            #countdown .small {
+                font-size:clamp(.65rem,2.7vw,.875rem)
+            }
+            .brand {
+                white-space:nowrap
+            }
+            a:focus-visible,button:focus-visible {
+                outline:3px solid #8a6743;
+                outline-offset:3px
+            }
+            @media(max-width:767px) {
+                .nav-inner {
+                    flex-wrap:wrap;
+                    padding:10px 16px
+                }
+                .menu-toggle {
+                    display:block
+                }
+                .nav-menu {
+                    display:none;
+                    width:100%;
+                    flex-direction:column;
+                    align-items:stretch;
+                    gap:0
+                }
+                .nav-menu.open {
+                    display:flex
+                }
+                .nav-menu a {
+                    padding:12px 8px;
+                    min-height:44px
+                }
+                .hero .btn,#rsvp .btn {
+                    width:100%;
+                    max-width:340px
+                }
+                .hero .eyebrow {
+                    letter-spacing:.14em
+                }
+                .hero .fs-4 {
+                    font-size:1.25rem!important
+                }
+                .ticket p:last-child {
+                    margin-bottom:0
+                }
+                .section h2 {
+                    font-size:clamp(1.5rem,5vw,2rem)
+                }
+                footer {
+                    padding-inline:16px
+                }
+                .count {
+                    font-size:clamp(1.35rem,6vw,2rem)
+                }
+            }
+            @media(prefers-reduced-motion:reduce) {
+                html {
+                    scroll-behavior:auto
+                }
+            }
+            .map-card iframe {
+                display:block;
+                width:100%;
+                height:clamp(260px,45vw,420px);
+                border:0;
+                border-radius:8px
+            }
+            .btn-primary:disabled {
+                background:var(--ink);
+                border-color:var(--ink);
+                opacity:.6
+            }
+            @media(max-width:767px) {
+                .map-card .btn {
+                    width:100%
+                }
+            }
+            .dev-notes {
+                max-width:850px;
+                margin:auto
+            }
+            .dev-notes .ticket {
+                height:100%;
+                text-align:left
+            }
+            .dev-label {
+                font-family:monospace;
+                font-size:.8rem;
+                letter-spacing:.08em;
+                color:var(--ink)
+            }
+            .dev-notes h3 {
+                font-size:1.15rem;
+                margin:10px 0
+            }
+            .dev-notes p {
+                margin-bottom:0
+            }
+            .dev-signoff {
+                font-size:.875rem;
+                margin-top:24px
+            }
+            .story-grid {
+                display:grid;
+                grid-template-columns:repeat(3,minmax(0,1fr));
+                gap:22px;
+                max-width:1080px;
+                margin:32px auto 0
+            }
+            .story-card {
+                background:#fffdf8;
+                border:1px solid #d8d1c4;
+                border-radius:12px;
+                overflow:hidden;
+                text-align:left;
+                min-width:0
+            }
+            .story-photo {
+                aspect-ratio:4/3;
+                background:#eae4d8;
+                position:relative;
+                display:grid;
+                place-items:center;
+                overflow:hidden
+            }
+            .story-photo img {
+                width:100%;
+                height:100%;
+                object-fit:cover;
+                position:absolute;
+                inset:0
+            }
+            .story-placeholder {
+                padding:16px;
+                text-align:center;
+                color:#536c73;
+                font-size:.85rem
+            }
+            .story-placeholder span {
+                display:block;
+                font-size:2rem
+            }
+            .story-double {
+                display:grid;
+                grid-template-columns:1fr 1fr;
+                gap:3px;
+                background:#fffdf8
+            }
+            .story-double .story-photo {
+                aspect-ratio:2/3
+            }
+            .story-copy {
+                padding:20px
+            }
+            .story-copy h3 {
+                font-family:Georgia,serif;
+                font-size:1.35rem
+            }
+            .story-copy p {
+                margin:0
+            }
+            .story-step {
+                font-size:.72rem;
+                letter-spacing:.13em;
+                color:#536c73;
+                display:block;
+                margin-bottom:8px
+            }
+            .nav-menu {
+                gap:2px
+            }
+            .nav-menu a {
+                padding:10px 8px;
+                font-size:.92rem
+            }
+            @media(max-width:991px) {
+                .story-grid {
+                    grid-template-columns:repeat(2,minmax(0,1fr))
+                }
+                .nav-inner {
+                    flex-wrap:wrap;
+                    padding:10px 16px
+                }
+                .menu-toggle {
+                    display:block
+                }
+                .nav-menu {
+                    display:none;
+                    width:100%;
+                    flex-direction:column;
+                    align-items:stretch
+                }
+                .nav-menu.open {
+                    display:flex
+                }
+                .nav-menu a {
+                    padding:12px 8px;
+                    min-height:44px
+                }
+            }
+            @media(max-width:575px) {
+                .story-grid {
+                    grid-template-columns:1fr;
+                    gap:18px
+                }
+                .story-copy {
+                    padding:18px
+                }
+            }
+            /* Album horizontal */
+            .story-album {
+                max-width:900px;
+                margin:32px auto 0;
+                background:#fffdf8;
+                border:1px solid #d8d1c4;
+                border-radius:18px;
+                padding:clamp(12px,3vw,30px)
+            }
+            .story-grid {
+                display:flex;
+                gap:0;
+                max-width:none;
+                margin:0;
+                overflow-x:auto;
+                scroll-snap-type:x mandatory;
+                scrollbar-width:thin;
+                scrollbar-color:#899798 #eae4d8;
+                overscroll-behavior-x:contain;
+                align-items:stretch
+            }
+            .story-card {
+                flex:0 0 100%;
+                scroll-snap-align:start;
+                min-width:0;
+                display:grid;
+                grid-template-columns: minmax(0,1.25fr) minmax(0,1fr);
+                align-items:center;
+                border:0;
+                background:transparent;
+                padding:8px;
+                gap:clamp(12px,3vw,32px)
+            }
+            .story-card>.story-photo,.story-double {
+                border-radius:8px;
+                overflow:hidden
+            }
+            .story-card>.story-photo,.story-double .story-photo {
+                aspect-ratio:4/3
+            }
+            .story-double .story-photo {
+                aspect-ratio:2/3
+            }
+            .story-photo img[hidden] {
+                display:none!important
+            }
+            .story-copy {
+                padding:10px;
+                text-align:left
+            }
+            .story-copy h3 {
+                font-size:clamp(1.3rem,3vw,2rem)
+            }
+            .album-controls {
+                display:flex;
+                align-items:center;
+                justify-content:space-between;
+                gap:12px;
+                margin:14px 0
+            }
+            .album-controls button {
+                border:1px solid #899798;
+                background:transparent;
+                color:var(--ink);
+                border-radius:50%;
+                width:44px;
+                height:44px;
+                font-size:1.4rem
+            }
+            .album-controls button:disabled {
+                opacity:.35
+            }
+            .album-years {
+                display:flex;
+                overflow-x:auto;
+                position:relative;
+                gap:0;
+                padding:4px 0 12px;
+                scrollbar-width:thin
+            }
+            .album-years button {
+                flex:1 0 105px;
+                border:0;
+                background:transparent;
+                color:var(--ink);
+                position:relative;
+                padding:0 6px;
+                font-size:.8rem;
+                min-height:60px;
+                display:flex;
+                flex-direction:column;
+                align-items:center;
+                gap:5px
+            }
+            .album-years button:before {
+                content:"";
+                position:absolute;
+                top:11px;
+                left:0;
+                right:0;
+                border-top:2px solid #c6c3b9
+            }
+            .album-years button:first-child:before {
+                left:50%
+            }
+            .album-years button:last-child:before {
+                right:50%
+            }
+            .album-dot {
+                z-index:1;
+                width:16px;
+                height:16px;
+                margin:4px 0;
+                border-radius:50%;
+                border:2px solid var(--ink);
+                background:#fffdf8
+            }
+            .album-years button[aria-current=true] .album-dot {
+                background:var(--ink);
+                box-shadow:0 0 0 4px #dce3e1
+            }
+            .album-years button[aria-current=true] {
+                font-weight:700
+            }
+            .album-years small {
+                font-size:.72rem
+            }
+            .album-hint {
+                font-size:.8rem;
+                color:#536c73;
+                margin:8px 0 0
+            }
+            @media(max-width:600px) {
+                .story-card {
+                    grid-template-columns:1fr;
+                    gap:6px;
+                    padding:4px
+                }
+                .story-copy {
+                    padding:12px 4px
+                }
+                .story-double .story-photo {
+                    aspect-ratio:3/4
+                }
+                .album-years button {
+                    flex-basis:95px
+                }
+            }
+            /* Fotografias: marco uniforme, sin recortes ni deformaciones. */
+            .story-card > .story-photo, .story-card > .story-double {
+                width:100%;
+                min-width:0;
+                aspect-ratio:4/3;
+                height:auto;
+                background:#eae4d8;
+            }
+            .story-card > .story-double {
+                grid-template-columns:repeat(2,minmax(0,1fr));
+                align-items:stretch;
+            }
+            .story-card > .story-double .story-photo {
+                aspect-ratio:auto;
+                min-width:0;
+                min-height:0;
+                height:100%;
+            }
+            .story-album .story-photo img {
+                display:block;
+                width:100%;
+                height:100%;
+                object-fit:contain;
+                object-position:center;
+                background:#eae4d8;
+            }
+            .story-album .story-photo img[hidden] {
+                display:none!important;
+            }
+            @media(max-width:600px) {
+                .story-card {
+                    grid-template-rows:auto 1fr;
+                    align-items:start;
+                }
+                .story-card > .story-photo, .story-card > .story-double {
+                    aspect-ratio:4/3;
+                }
+            }
+			/* Carrusel interior de fotografías */
+
+.story-photo.photo-carousel {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #eae4d8;
+    border-radius: 12px;
+}
+
+/* Contenedor desplazable */
+
+.photo-carousel .photo-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+}
+
+.photo-track::-webkit-scrollbar {
+    display: none;
+}
+
+/* Fotografías de diferentes resoluciones */
+
+.story-photo.photo-carousel .photo-track img {
+    position: static;
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+/* Flechas de navegación */
+
+.photo-prev,
+.photo-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(52, 75, 82, 0.8);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.photo-prev {
+    left: 10px;
+}
+
+.photo-next {
+    right: 10px;
+}
+
+.photo-prev:hover,
+.photo-next:hover {
+    background: #344b52;
+}
+
+/* Indicadores inferiores */
+
+.photo-dots {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 20px;
+}
+
+.photo-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+}
+
+.photo-dot.active {
+    background: white;
+    transform: scale(1.3);
+}
+
+/* Adaptación a móviles */
+
+@media (max-width: 576px) {
+
+    .photo-prev,
+    .photo-next {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .photo-dots {
+        bottom: 8px;
+    }
+
+}
+        </style>
+    </head>
+    <body>
+        <nav class="site-nav" aria-label="Navegación principal">
+            <div class="nav-inner">
+                <a class="brand fs-4 text-decoration-none text-reset" href="#inicio">V &amp; N</a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav-menu">☰ Menú</button>
+                <div class="nav-menu" id="nav-menu">
+                    <a class="nav-link" href="#historia">Nuestra historia</a><a class="nav-link" href="#boda">Itinerario</a><a class="nav-link" href="#viaje">El viaje</a><a class="nav-link" href="#rsvp">¿Nos acompañas?</a><a class="nav-link" href="#notas">Notas de los desarrolladores</a>
+                </div>
+            </div>
+        </nav>
+        <header id="inicio" class="hero text-center">
+            <div class="fs-1">
+                ✈
+            </div>
+            <p class="eyebrow">NUESTRO PRÓXIMO DESTINO</p><h1>Virginia &amp; Nacho</h1><p class="fs-4">¡Nos casamos!</p><p class="eyebrow">31 · 07 · 2027 — LEÓN</p><a class="btn btn-primary px-4 py-2 mt-3" href="#rsvp">Confirmar asistencia</a>
+        </header>
+        <main>
+            <section class="section container text-center">
+                <h2>De mejores amigos a compañeros de viaje</h2><p class="mt-3">Nos encantaría que nos acompañaras en esta nueva aventura.</p>
+                <div class="row g-2 mx-auto mt-4" style="max-width:560px" id="countdown">
+                </div>
+            </section>
+            <section id="historia" class="section container text-center">
+                <p class="eyebrow">NUESTRO VIAJE HASTA AQUÍ</p><h2>Nuestra historia</h2><p>De mejores amigos a compañeros de vida.</p>
+                <div class="story-album" role="region" aria-label="Álbum de nuestra historia">
+                    <div class="story-grid" id="album-track" tabindex="0" aria-label="Desliza para recorrer las fotos">
+                        <article class="story-card" data-step="01">
+                            <div class="story-double">
+                                <div class="story-photo">
+                                    <div class="story-placeholder" aria-hidden="true">
+                                        <span>▧</span>Virginia pequeña
+                                    </div>
+                                    <img src="images/vrc.JPG" alt="Virginia pequeña" loading="lazy" onerror="this.hidden=true">
+                                </div>
+                                <div class="story-photo">
+                                    <div class="story-placeholder" aria-hidden="true">
+                                        <span>▧</span>Nacho pequeño
+                                    </div>
+                                    <img src="images/ids.jpg" alt="Nacho pequeño" loading="lazy" onerror="this.hidden=true">
+                                </div>
+                            </div>
+                            <div class="story-copy">
+                                <span class="story-step">01 · LOS COMIENZOS</span><h3>Dos pequeños protagonistas</h3><p>Por aquel entonces, ninguno imaginaba que acabaríamos compartiendo esta aventura.</p>
+                            </div>
+                        </article>
+                        <article class="story-card" data-step="02">
+                            <div class="story-photo">
+                                <div class="story-placeholder" aria-hidden="true">
+                                    <span>▧</span>Amistad
+                                </div>
+                                <img src="images/amigos.jpeg" alt="Adolescencia" loading="lazy" onerror="this.hidden=true">
+                            </div>
+                            <div class="story-copy">
+                                <span class="story-step">02 · LA AMISTAD</span><h3>Aquellos maravillosos años</h3><p>Entre cambios, risas y recuerdos que hoy nos hacen sonreír.</p>
+                            </div>
+                        </article>
+                        <article class="story-card" data-step="03">
+                            <div class="story-photo">
+                                <div class="story-placeholder" aria-hidden="true">
+                                    <span>▧</span>Novios
+                                </div>
+                                <img src="images/novios.jpg" alt="Amigos" loading="lazy" onerror="this.hidden=true">
+                            </div>
+                            <div class="story-copy">
+                                <span class="story-step">03 · NOVIOS</span><h3>Oficialmente novios</h3><p>Ella tardó un poquito más en darse cuenta de lo que, seguramente, ella ya sabía hacia tiempo. Como buena hija de minero, hizo falta ... mucha perseverancia.</p>
+                            </div>
+                        </article>
+                        <article class="story-card" data-step="04">
+                            <div class="story-photo">
+                                <div class="story-placeholder" aria-hidden="true">
+                                    <span>▧</span>Universidad
+                                </div>
+                                <img src="images/graduacion.jpg" alt="Universidad" loading="lazy" onerror="this.hidden=true">
+                            </div>
+                            <div class="story-copy">
+                                <span class="story-step">04 · LA UNIVERSIDAD</span><h3>Dos futuros ingenieros</h3><p>Entre apuntes, exámenes y muchas horas en la biblioteca, fuimos escribiendo nuestra propia historia. Y bueno, también fuimos a alguna que otra espicha.</p>
+                            </div>
+                        </article>
+                        <article class="story-card" data-step="05">
+
+							<div class="story-photo photo-carousel">
+
+								<div class="photo-track">
+
+									<img src="images/foto1.jpg"
+										 loading="lazy">
+
+									<img src="images/foto2.jpg"
+										 loading="lazy">
+
+									<img src="images/foto3.jpg"
+										 loading="lazy">
+
+									<img src="images/foto4.jpg"
+										 loading="lazy">
+								</div>
+
+								<button type="button"
+										class="photo-prev"
+										aria-label="Fotografía anterior">
+									&#10094;
+								</button>
+
+								<button type="button"
+										class="photo-next"
+										aria-label="Fotografía siguiente">
+									&#10095;
+								</button>
+
+								<div class="photo-dots"></div>
+
+							</div>
+
+							<div class="story-copy">
+
+								<span class="story-step">
+									05 · NUESTRA VIDA JUNTOS
+								</span>
+
+								<h3>De amigos a compañeros de vida</h3>
+
+								<p>
+									Viajes, planes, pequeñas aventuras
+									y muchos momentos compartidos.
+								</p>
+
+							</div>
+
+						</article>
+                        <article class="story-card" data-step="06">
+                            <div class="story-photo">
+                                <div class="story-placeholder" aria-hidden="true">
+                                    <span>▧</span>Boda
+                                </div>
+                                <img src="images/final.jpg" alt="Boda" loading="lazy" onerror="this.hidden=true">
+                            </div>
+                            <div class="story-copy">
+                                <span class="story-step">06 · EL SIGUIENTE CAPÍTULO</span><h3>¡Nos casamos!</h3><p>Después de 11 años de novios, toca embarcarnos en nuestra siguiente aventura. Y queremos compartirla contigo.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="album-controls">
+                        <button id="album-prev" type="button" aria-label="Etapa anterior">‹</button><span id="album-count" aria-live="polite">01 / 06</span><button id="album-next" type="button" aria-label="Etapa siguiente">›</button>
+                    </div>
+                    <div class="album-years" aria-label="Eje temporal">
+                        <button type="button" data-index="0" aria-current="true"><span class="album-dot"></span><span>Infancia</button><button type="button" data-index="1" aria-current="false"><span class="album-dot"></span><span>Amistad</span><small></small></button><button type="button" data-index="2" aria-current="false"><span class="album-dot"></span><span>Novios</span><small></small></button><button type="button" data-index="3" aria-current="false"><span class="album-dot"></span><span>Universidad</span><small></small></button><button type="button" data-index="4" aria-current="false"><span class="album-dot"></span><span>Vida juntos</span><small></small></button><button type="button" data-index="5" aria-current="false"><span class="album-dot"></span>La boda</button>
+                    </div>
+                    <p class="album-hint">Desliza las fotos o selecciona una etapa en la línea temporal.</p>
+                </div>
+            </section>
+            <section id="boda" class="section" style="background:var(--sand)">
+                <div class="container" style="max-width:750px">
+                    <h2 class="text-center mb-4">El itinerario</h2>
+                    <div class="ticket">
+                        <p class="eyebrow">TARJETA DE EMBARQUE · V & N</p>
+                        <div class="stop">
+                            📍 &nbsp; León · Punto de encuentro
+                        </div>
+                        <div class="stop">
+                            🚌 &nbsp; Salida en autobús
+                        </div>
+                        <div class="stop">
+                            💍 &nbsp; Ceremonia · El Cigarral de Cembranos
+                        </div>
+                        <div class="stop">
+                            🍽 &nbsp; Banquete
+                        </div>
+                        <div class="stop">
+                            ♫ &nbsp; Baile y celebración
+                        </div>
+                        <div class="stop">
+                            🚌 &nbsp; Regreso a León
+                        </div>
+                        <p class="small mt-3 mb-0">Horarios y punto de recogida próximamente.</p>
+                    </div>
+                </div>
+            </section>
+            <section id="viaje" class="section container text-center">
+                <h2>Información para el viaje</h2>
+                <div class="row g-3 mt-3">
+                    <div class="col-md-4">
+                        <div class="ticket h-100">
+                            <h3 class="h5">Ubicación</h3><p class="mb-1"><strong>El Cigarral de Cembranos</strong></p><p>Carretera de San Cibrián, s/n<br>24231 Cembranos (León)</p><a class="btn btn-outline-secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=El%20Cigarral%20de%20Cembranos%2C%20Carretera%20de%20San%20Cibrian%2C%20Cembranos%2C%20Leon%2C%20Espa%C3%B1a" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="ticket h-100">
+                            <h3 class="h5">Autobuses</h3><p>Habrá información sobre las salidas y el regreso a León.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="ticket h-100">
+                            <h3 class="h5">Horarios</h3><p>Consulta aquí los detalles cuando estén confirmados.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="ticket mt-4 map-card">
+                    <h3 class="h5 mb-3">Dónde celebramos la boda</h3>
+                    <iframe title="Google Maps: El Cigarral de Cembranos" src="https://maps.google.com/maps?q=El%20Cigarral%20de%20Cembranos%2C%20Carretera%20de%20San%20Cibrian%2C%20Cembranos%2C%20Leon%2C%20Espa%C3%B1a&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+                    </iframe>
+                    <a class="btn btn-primary mt-3" href="https://www.google.com/maps/search/?api=1&amp;query=El%20Cigarral%20de%20Cembranos%2C%20Carretera%20de%20San%20Cibrian%2C%20Cembranos%2C%20Leon%2C%20Espa%C3%B1a" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>
+                </div>
+            </section>
+            <section id="rsvp" class="section text-center" style="background:var(--sand)">
+                <div class="container" style="max-width:600px">
+                    <h2>¿Nos acompañas?</h2><p>Pronto podrás confirmar tu asistencia y tus necesidades de transporte y alimentación.</p>
+                    <!-- Sustituir este aviso por un enlace a un formulario privado de Google Forms o Microsoft Forms. -->
+                    <button class="btn btn-primary" disabled>Confirmar asistencia</button><p class="small mt-2 mb-0">Todavía no disponible</p>
+                </div>
+            </section>
+            <section id="notas" class="section container text-center">
+                <div class="dev-notes">
+                    <p class="eyebrow mb-2">ENTRE INGENIEROS</p><h2>Notas de los desarrolladores</h2><p>Porque organizar una boda también tiene sus incidencias.</p>
+                    <div class="row g-3 mt-3">
+                        <div class="col-md-6">
+                            <article class="ticket">
+                                <span class="dev-label">&lt;/&gt; · MODO COLABORATIVO</span><h3>¿Sugerencias para mejorar la web?</h3><p>A todo el que quiera hacer recomendaciones sobre la web, le paso el repositorio. ¡Se aceptan pull requests, no solo opiniones!</p>
+                            </article>
+                        </div>
+                        <div class="col-md-6">
+                            <article class="ticket">
+                                <span class="dev-label">🐞 · SOPORTE TÉCNICO</span><h3>Departamento de incidencias: Cris</h3><p>Y para Cris, que es muy fan de reportar incidencias por privado: hemos habilitado un canal exclusivo. Eso sí, el plazo de resolución es hasta después de la luna de miel.</p>
+                            </article>
+                        </div>
+                    </div>
+                    <p class="dev-signoff">Versión 1.0 · Boda en producción el 31/07/2027 · Esperemos que sin bugs.</p>
+                </div>
+            </section>
+        </main>
+        <footer class="text-center py-4">
+            Virginia &amp; Nacho · 31.07.2027
+        </footer>
+        <script>
+            function update() { const seconds = Math.max(0, Math.floor((new Date('2027-07-31T00:00:00+02:00') - Date.now()) / 1000)); const vals = [Math.floor(seconds / 86400), Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60]; document.getElementById('countdown').innerHTML = vals.map((v, i) => `<div class="col-3"><div class="count">${v}</div><div class="small">${['Días', 'Horas', 'Minutos', 'Segundos'][i]}</div></div>`).join(''); }
+            update();
+            setInterval(update, 1000);
+            const toggle = document.querySelector('.menu-toggle'), menu = document.getElementById('nav-menu');
+            function closeMenu() { menu.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); }
+            toggle.addEventListener('click', () => { const open = menu.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(open)); });
+            menu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+            document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) {
+                closeMenu();
+                toggle.focus();
+            } });
+            window.matchMedia('(min-width:992px)').addEventListener('change', closeMenu);
+        </script>
+        <script>
+            (() => { const track = document.getElementById('album-track'), cards = [...track.children], tabs = [...document.querySelectorAll('.album-years button')], prev = document.getElementById('album-prev'), next = document.getElementById('album-next'), count = document.getElementById('album-count'); let active = 0; const reduced = matchMedia('(prefers-reduced-motion: reduce)'); function sync(i) { active = i; tabs.forEach((b, j) => b.setAttribute('aria-current', String(i === j))); prev.disabled = i === 0; next.disabled = i === cards.length - 1; count.textContent = String(i + 1).padStart(2, '0') + ' / ' + String(cards.length).padStart(2, '0'); const b = tabs[i], bar = b.parentElement; bar.scrollTo({ left: b.offsetLeft - bar.clientWidth / 2 + b.offsetWidth / 2, behavior: reduced.matches ? 'auto' : 'smooth' }); } function go(i) { i = Math.max(0, Math.min(cards.length - 1, i)); track.scrollTo({ left: cards[i].offsetLeft - cards[0].offsetLeft, behavior: reduced.matches ? 'auto' : 'smooth' }); sync(i); } track.addEventListener('scroll', () => { let i = Math.max(0, Math.min(cards.length - 1, Math.round(track.scrollLeft / track.clientWidth))); if (i !== active)
+                sync(i); }, { passive: true }); tabs.forEach((b, i) => b.addEventListener('click', () => go(i))); prev.addEventListener('click', () => go(active - 1)); next.addEventListener('click', () => go(active + 1)); track.addEventListener('keydown', e => { if (['ArrowLeft', 'ArrowRight'].includes(e.key)) {
+                e.preventDefault();
+                go(active + (e.key === 'ArrowRight' ? 1 : -1));
+            } }); sync(0); })();
+			// Carruseles interiores de fotografías
+
+document.querySelectorAll('.photo-carousel').forEach(carousel => {
+
+    const track = carousel.querySelector('.photo-track');
+    const images = track.querySelectorAll('img');
+
+    const prev = carousel.querySelector('.photo-prev');
+    const next = carousel.querySelector('.photo-next');
+    const dotsContainer = carousel.querySelector('.photo-dots');
+
+    let currentIndex = 0;
+
+    // Cambiar fotografía
+
+    function showPhoto(index) {
+
+        currentIndex = (index + images.length) % images.length;
+
+        track.scrollTo({
+            left: currentIndex * track.clientWidth,
+            behavior: 'smooth'
+        });
+
+        updateDots();
+    }
+
+    // Actualizar los indicadores
+
+    function updateDots() {
+
+        dotsContainer.querySelectorAll('.photo-dot')
+            .forEach((dot, index) => {
+
+                dot.classList.toggle(
+                    'active',
+                    index === currentIndex
+                );
+
+            });
+    }
+
+    // Crear un indicador por fotografía
+
+    images.forEach((image, index) => {
+
+        const dot = document.createElement('button');
+
+        dot.type = 'button';
+        dot.className = 'photo-dot';
+
+        dot.setAttribute(
+            'aria-label',
+            `Ver fotografía ${index + 1}`
+        );
+
+        dot.addEventListener('click', event => {
+
+            event.stopPropagation();
+            showPhoto(index);
+
+        });
+
+        dotsContainer.appendChild(dot);
+
+    });
+
+    // Fotografía anterior
+
+    prev.addEventListener('click', event => {
+
+        event.stopPropagation();
+        showPhoto(currentIndex - 1);
+
+    });
+
+    // Fotografía siguiente
+
+    next.addEventListener('click', event => {
+
+        event.stopPropagation();
+        showPhoto(currentIndex + 1);
+
+    });
+
+    // Detectar desplazamiento manual en móvil
+
+    track.addEventListener('scroll', () => {
+
+        currentIndex = Math.round(
+            track.scrollLeft / track.clientWidth
+        );
+
+        currentIndex = Math.max(
+            0,
+            Math.min(currentIndex, images.length - 1)
+        );
+
+        updateDots();
+
+    }, { passive: true });
+
+    // Mantener la posición al cambiar de resolución
+
+    window.addEventListener('resize', () => {
+
+        track.scrollLeft = currentIndex * track.clientWidth;
+
+    });
+
+    // Inicialización
+
+    updateDots();
+
+});
+        </script>
+    </body>
+</html>
