@@ -900,7 +900,7 @@
             Virginia &amp; Nacho · 31.07.2027
         </footer>
         <script>
-            function update() { const seconds = Math.max(0, Math.floor((new Date('2027-07-31T00:00:00+02:00') - Date.now()) / 1000)); const vals = [Math.floor(seconds / 86400), Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60]; document.getElementById('countdown').innerHTML = vals.map((v, i) => `<div class="col-3"><div class="count">${v}</div><div class="small">${['Días', 'Horas', 'Minutos', 'Segundos'][i]}</div></div>`).join(''); }
+            function update() { const seconds = Math.max(0, Math.floor((new Date('2027-07-31T13:30:00+02:00') - Date.now()) / 1000)); const vals = [Math.floor(seconds / 86400), Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60]; document.getElementById('countdown').innerHTML = vals.map((v, i) => `<div class="col-3"><div class="count">${v}</div><div class="small">${['Días', 'Horas', 'Minutos', 'Segundos'][i]}</div></div>`).join(''); }
             update();
             setInterval(update, 1000);
             const toggle = document.querySelector('.menu-toggle'), menu = document.getElementById('nav-menu');
